@@ -1,0 +1,151 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    background-color: lightblue
+}
+
+h1 {
+    font-size: 1.5rem;
+}
+
+h2 {
+    font-size: 1.25rem;
+}
+
+h3 {
+    font-size: 1rem;
+}
+
+p {
+    font-size: 0.875rem;
+}
+
+header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto;
+    gap: 10px;  
+    align-items: center;
+
+    background-color: darkblue;
+    color: whitesmoke;
+}  
+
+header hr {
+    border: 1px solid whitesmoke;
+}
+
+.foto-de-perfil-container {
+    text-align: center;
+}
+
+#foto-de-perfil {   
+    height: auto;
+
+    border-radius: 50%;
+    border: 2px solid whitesmoke;
+
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    
+    margin: 10px;
+}
+
+.menu {
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.contato {
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    overflow: hidden;   
+}
+
+.menu li, .contato li {
+    float: left;
+}
+
+.menu a {
+    display: block;
+    text-decoration: none;
+    font-size: 1rem;
+
+    color: whitesmoke;
+    
+    padding: 10px;
+}
+
+.menu a:hover, .contato a:hover {
+    color: darkblue;
+    background-color: whitesmoke;
+}
+
+.contato a {
+    display: block;
+    text-decoration: none;
+    font-size: 1rem;
+    margin: 3px 5px;
+
+    color: whitesmoke;
+}
+
+main {
+  flex: 1;
+  color: darkblue; 
+
+  display: flex;
+  flex-direction: column;   
+
+  justify-content:baseline;
+
+  padding: 10px
+}
+
+main ul {
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+main li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto;
+
+    align-items: center;
+
+    margin: 10px 10px;
+}
+
+main hr {
+    border: 2px solid darkblue;
+}
+
+.img-ins, .projeto-imagem {
+    width: 175px;
+    margin: 10px;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+    background-color: darkblue;
+    color: whitesmoke;
+}
